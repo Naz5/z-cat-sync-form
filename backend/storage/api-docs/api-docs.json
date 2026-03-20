@@ -1,0 +1,132 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Zoho CRM Integration API",
+        "description": "API documentation for Zoho CRM accounts and deals integration",
+        "contact": {
+            "email": "support@example.com"
+        },
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "http://localhost:8000/api",
+            "description": "Local Development Server"
+        }
+    ],
+    "paths": {
+        "/zoho-integration": {
+            "post": {
+                "tags": [
+                    "Integration"
+                ],
+                "summary": "Synchronize data with Zoho CRM",
+                "description": "Creates or updates an Account in Zoho CRM and links a new Deal to it.",
+                "operationId": "d7e94dba2ee4ff179255a6e3bec11dce",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "account_name",
+                                    "website",
+                                    "phone",
+                                    "deal_name",
+                                    "deal_stage"
+                                ],
+                                "properties": {
+                                    "account_name": {
+                                        "type": "string",
+                                        "maxLength": 120,
+                                        "minLength": 2,
+                                        "example": "CRMOZ"
+                                    },
+                                    "website": {
+                                        "type": "string",
+                                        "format": "url",
+                                        "example": "https://crmoz.com"
+                                    },
+                                    "phone": {
+                                        "type": "string",
+                                        "maxLength": 20,
+                                        "minLength": 7,
+                                        "example": "+1234567890"
+                                    },
+                                    "deal_name": {
+                                        "type": "string",
+                                        "maxLength": 120,
+                                        "minLength": 2,
+                                        "example": "Big Deal"
+                                    },
+                                    "deal_stage": {
+                                        "type": "string",
+                                        "enum": [
+                                            "Qualification",
+                                            "Needs Analysis",
+                                            "Proposal/Price Quote",
+                                            "Closed Won"
+                                        ],
+                                        "example": "Qualification"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Integration successful",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "account_id": {
+                                                    "type": "string",
+                                                    "example": "51234567890"
+                                                },
+                                                "deal_id": {
+                                                    "type": "string",
+                                                    "example": "51234567891"
+                                                },
+                                                "account_url": {
+                                                    "type": "string",
+                                                    "example": "https://crm.zoho.com/..."
+                                                },
+                                                "deal_url": {
+                                                    "type": "string",
+                                                    "example": "https://crm.zoho.com/..."
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation error"
+                    },
+                    "500": {
+                        "description": "Zoho API error"
+                    }
+                }
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Integration",
+            "description": "Integration"
+        }
+    ]
+}

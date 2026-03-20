@@ -1,0 +1,29 @@
+# Backend
+/backend/node_modules
+/backend/vendor
+/backend/.env
+/backend/.env.backup
+/backend/.env.production
+/backend/storage/*.key
+/backend/public/build
+/backend/public/storage
+/backend/.phpunit.cache
+/backend/.phpunit.result.cache
+/backend/auth.json
+/backend/Homestead.json
+/backend/Homestead.yaml
+
+# Frontend
+/frontend/node_modules
+/frontend/dist
+/frontend/dist-ssr
+/frontend/*.local
+/frontend/logs
+/frontend/*.log
+/frontend/npm-debug.log*
+
+# General
+.DS_Store
+.idea
+.vscode
+/.fleet
