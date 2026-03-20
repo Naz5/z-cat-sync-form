@@ -1,5 +1,21 @@
-# Vue 3 + TypeScript + Vite
+# Zoho CRM Integration Frontend
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+This is the frontend for the Zoho CRM Integrator project, built with Vue 3, Vite, and Tailwind CSS.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## 🚀 Features
+
+- **Premium UI**: Modern design with glassmorphism and smooth Lucide icon animations.
+- **Pinia Stores**: Reactive state management for form submission and status tracking.
+- **Zod Validation**: Robust client-side validation to match backend requirements.
+- **Responsive Layout**: Fully optimized for desktop and mobile devices.
+
+## 📦 Setup & Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## ⚙️ Configuration
+
+The frontend communicates with the Laravel backend at `localhost:8000` by default. You can adjust the API base URL in the stores if needed.
