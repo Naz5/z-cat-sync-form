@@ -1,0 +1,14 @@
+{
+  "project": {
+    "name": "z-cat-sync-form",
+    "id": ""
+  },
+  "client": {
+    "source": "client/dist"
+  },
+  "functions": {
+    "targets": [
+      "zoho_integration"
+    ]
+  }
+}

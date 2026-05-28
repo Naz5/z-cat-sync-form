@@ -1,0 +1,70 @@
+{
+  "tables": [
+    {
+      "table_name": "Accounts",
+      "columns": [
+        {
+          "column_name": "Account_Name",
+          "data_type": "VarChar",
+          "max_length": 120,
+          "is_nullable": false
+        },
+        {
+          "column_name": "Website",
+          "data_type": "VarChar",
+          "max_length": 255,
+          "is_nullable": false
+        },
+        {
+          "column_name": "Phone",
+          "data_type": "VarChar",
+          "max_length": 20,
+          "is_nullable": false
+        },
+        {
+          "column_name": "File_Store_ID",
+          "data_type": "VarChar",
+          "max_length": 100,
+          "is_nullable": true
+        },
+        {
+          "column_name": "CRM_Account_ID",
+          "data_type": "VarChar",
+          "max_length": 100,
+          "is_nullable": true
+        }
+      ]
+    },
+    {
+      "table_name": "Deals",
+      "columns": [
+        {
+          "column_name": "Account_ID",
+          "data_type": "BigInt",
+          "is_nullable": false,
+          "is_foreign_key": true,
+          "parent_table": "Accounts",
+          "parent_column": "ROWID"
+        },
+        {
+          "column_name": "Deal_Name",
+          "data_type": "VarChar",
+          "max_length": 120,
+          "is_nullable": false
+        },
+        {
+          "column_name": "Deal_Stage",
+          "data_type": "VarChar",
+          "max_length": 50,
+          "is_nullable": false
+        },
+        {
+          "column_name": "CRM_Deal_ID",
+          "data_type": "VarChar",
+          "max_length": 100,
+          "is_nullable": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "13532000000014025",
+      "name": "Project-Rainfall",
+      "domain": {
+        "id": "30041695293",
+        "name": "project-rainfall-20114964858.development"
+      },
+      "timezone": "Europe/Kyiv",
+      "env": [
+        {
+          "idx": 1,
+          "id": "20114964858",
+          "name": "Development",
+          "type": 3,
+          "env_status": "Active",
+          "project_details": {
+            "project_name": "Project-Rainfall",
+            "id": "13532000000014025",
+            "project_type": "Live"
+          },
+          "is_default": true,
+          "action_required": false
+        }
+      ]
+    }
+  ]
+}
